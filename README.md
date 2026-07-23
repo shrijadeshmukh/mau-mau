@@ -1,2 +1,4 @@
-# mau-mau
-My personal repository
+# About mau-mau
+My Inetrests: Learning 
+
+My Hobbies : Learning
